@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Purwana Rijki Pirmansah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div class="container">
+    <div id="editToolbar" class="edit-toolbar hidden">
+      <p class="edit-toolbar__title">Mode Edit CV</p>
+      <div class="edit-toolbar__actions">
+        <button id="saveCvBtn" type="button" class="btn btn-primary">Simpan ke Database</button>
+        <button id="cancelEditBtn" type="button" class="btn btn-secondary">Batal</button>
+      </div>
+    </div>
+
+    <header class="hero card reveal">
+      <div class="profile-wrap">
+        <img id="profilePhoto" src="img/profil.jpg" alt="Foto Profil">
+      </div>
+      <div>
+        <h1 id="typingName" class="typing-name" data-text=""></h1>
+        <p id="profileTagline" class="tagline"></p>
+        <ul id="contactList" class="contact-list"></ul>
+      </div>
+      <div class="hero-actions">
+        <button id="editCvBtn" type="button" class="btn btn-outline">Edit CV</button>
+        <button id="themeToggle" class="theme-toggle" aria-label="Ganti tema">Mode Gelap</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="section card reveal">
+        <h2>Pendidikan</h2>
+        <div id="educationList" class="timeline"></div>
+      </section>
+
+      <section class="section card reveal">
+        <h2>Pengalaman Kerja</h2>
+        <div id="experienceList" class="timeline"></div>
+      </section>
+
+      <section class="section card full reveal">
+        <h2>Proyek</h2>
+        <div id="projectsList" class="timeline"></div>
+      </section>
+
+      <section class="section card reveal">
+        <h2>Kemampuan</h2>
+        <div id="skillsSection"></div>
+      </section>
+
+      <section class="section card reveal">
+        <h2>Pelatihan & Sertifikasi</h2>
+        <div id="certificationsList" class="timeline"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p id="footerText"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
